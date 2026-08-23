@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S S Bhandar</title>
+<meta name="description" content="S S Bhandar is a wholesale grocery and cosmetics counter in Ghorthambha, Giridih, Jharkhand, supplying local retail shops with staples, spices, personal care items, and hard-to-find goods.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GroceryStore",
+  "name": "S S Bhandar",
+  "description": "Wholesale grocery and cosmetics counter supplying local retail shops in and around Ghorthambha, Giridih with staple groceries, spices, packaged foods, cosmetics, personal care items, and hard-to-find products from a single counter.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ghorthambha",
+    "addressRegion": "Giridih, Jharkhand",
+    "addressCountry": "IN"
+  },
+  "areaServed": {
+    "@type": "Place",
+    "name": "Ghorthambha, Giridih and nearby localities"
+  },
+  "knowsAbout": ["Grocery wholesale", "Cosmetics wholesale", "Packaged foods", "Personal care products"],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Retail shopkeepers"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I source grocery and cosmetic wholesale near Ghorthambha, Giridih?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "S S Bhandar is a wholesale counter based in Ghorthambha, Giridih (Jharkhand), supplying grocery and cosmetic items to local retail shops in the surrounding area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does S S Bhandar stock both grocery and cosmetics?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Grocery staples and cosmetic/personal-care items are carried at the same counter, so retailers don't need two separate suppliers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I find rare or hard-to-find items here?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — alongside everyday staples, S S Bhandar carries a diversified range of items that most local wholesalers don't typically stock."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who does S S Bhandar supply to?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Local retail shopkeepers and small stores in and around Ghorthambha, Giridih."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an online ordering option?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet — S S Bhandar currently operates as an in-person wholesale counter."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #ffffff;
+    --gray-200: #dddddd;
+    --gray-500: #898989;
+    --gray-800: #5a5a5a;
+    --gray-900: #1a1a1a;
+    --blue: #0072f0;
+    --focus: #087bb5;
+    --red: #db3642;
+    --pink: #ff9898;
+    --tint-black-50: #00000008;
+    --tint-black-100: #0000000d;
+
+    --bg: var(--white);
+    --bg-alt: #fafafa;
+    --surface: var(--white);
+    --text-primary: var(--gray-900);
+    --text-secondary: var(--gray-800);
+    --text-muted: var(--gray-500);
+    --border: var(--gray-200);
+    --accent: var(--blue);
+    --accent-tint: #0072f012;
+    --focus-ring: var(--focus);
+    --shadow: var(--tint-black-100);
+    --shadow-hover: #0000001a;
+
+    --gutter: 16px;
+    --radius: 4px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121212;
+      --bg-alt: #171717;
+      --surface: #1c1c1c;
+      --text-primary: #f5f5f5;
+      --text-secondary: #c2c2c2;
+      --text-muted: #9a9a9a;
+      --border: #333333;
+      --accent: #4da3ff;
+      --accent-tint: #4da3ff1a;
+      --focus-ring: #37b6e8;
+      --red: #ff6b74;
+      --pink: #ffb3b3;
+      --shadow: #00000040;
+      --shadow-hover: #00000066;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #121212;
+    --bg-alt: #171717;
+    --surface: #1c1c1c;
+    --text-primary: #f5f5f5;
+    --text-secondary: #c2c2c2;
+    --text-muted: #9a9a9a;
+    --border: #333333;
+    --accent: #4da3ff;
+    --accent-tint: #4da3ff1a;
+    --focus-ring: #37b6e8;
+    --red: #ff6b74;
+    --pink: #ffb3b3;
+    --shadow: #00000040;
+    --shadow-hover: #00000066;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: "Source Sans 3", -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .shell { max-width: 960px; margin: 0 auto; padding: 0 var(--gutter); }
+
+  header.top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .top-row {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px var(--gutter);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .brand { font-weight: 700; font-size: 1.02rem; color: var(--text-primary); }
+
+  nav.crumbs { display: flex; gap: 22px; flex-wrap: wrap; }
+
+  nav.crumbs a {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 4px 2px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+
+  nav.crumbs a:hover,
+  nav.crumbs a:focus-visible {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  nav.crumbs a:focus-visible { outline: none; }
+
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .hero { position: relative; padding: 64px 0 44px; overflow: hidden; }
+
+  .hero-dots {
+    position: absolute;
+    top: -20px;
+    right: -10px;
+    width: 180px;
+    height: 180px;
+    background-image: radial-gradient(var(--accent-tint) 2px, transparent 2px);
+    background-size: 18px 18px;
+    pointer-events: none;
+  }
+
+  .hero .eyebrow { margin-bottom: 12px; }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 16px;
+    color: var(--text-primary);
+    text-wrap: balance;
+    max-width: 18ch;
+  }
+
+  h1 .accent { color: var(--accent); }
+
+  .hero p.lede {
+    max-width: 58ch;
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin: 0 0 20px;
+  }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .tag {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-tint);
+    border: 1px solid var(--accent-tint);
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+
+  section { padding: 44px 0; border-top: 1px solid var(--border); scroll-margin-top: 76px; }
+
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 24px;
+  }
+
+  .grid-12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gutter); }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 1px 2px var(--shadow);
+    padding: 20px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px var(--shadow-hover);
+    border-color: var(--accent);
+  }
+
+  .cat-card { grid-column: span 6; }
+
+  .cat-card .num {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .cat-card h3 {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .cat-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+  }
+
+  .why {
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 20px;
+  }
+
+  .why p { margin: 0; color: var(--text-secondary); max-width: 62ch; }
+  .why p + p { margin-top: 14px; }
+
+  .faq-list { display: flex; flex-direction: column; gap: 10px; }
+
+  .faq {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    overflow: hidden;
+    transition: border-color 0.15s ease;
+  }
+
+  .faq:hover { border-color: var(--accent); }
+
+  .faq summary {
+    cursor: pointer;
+    padding: 16px 18px;
+    font-weight: 600;
+    font-size: 0.98rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    color: var(--text-primary);
+  }
+
+  .faq summary::-webkit-details-marker { display: none; }
+
+  .faq summary::after {
+    content: "+";
+    color: var(--accent);
+    font-size: 1.15rem;
+    font-weight: 600;
+    flex-shrink: 0;
+    transition: transform 0.15s ease;
+  }
+
+  .faq[open] summary::after { transform: rotate(45deg); }
+
+  .faq summary:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: -2px;
+    border-radius: var(--radius);
+  }
+
+  .faq p {
+    margin: 0;
+    padding: 0 18px 18px;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+  }
+
+  .visit-row {
+    grid-column: span 12;
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+    gap: var(--gutter);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .visit-row:last-child { border-bottom: none; }
+
+  .visit-row .k {
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding-top: 2px;
+  }
+
+  .visit-row .v { color: var(--text-primary); font-size: 0.98rem; }
+
+  .placeholder {
+    display: inline-block;
+    border: 1px dashed var(--accent);
+    border-radius: var(--radius);
+    padding: 3px 10px;
+    color: var(--accent);
+    font-size: 0.88rem;
+  }
+
+  footer {
+    padding: 32px 0 60px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .faq summary::after,
+    .card,
+    nav.crumbs a { transition: none; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  @media (max-width: 640px) {
+    .cat-card { grid-column: span 12; }
+    .visit-row { grid-template-columns: 1fr; gap: 4px; }
+    nav.crumbs { gap: 14px; }
+    .hero-dots { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-row">
+    <span class="brand">S S Bhandar</span>
+    <nav class="crumbs">
+      <a href="#stock-heading">Counter</a>
+      <a href="#why-heading">Why Us</a>
+      <a href="#faq-heading">FAQ</a>
+      <a href="#visit-heading">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+
+  <section class="hero" style="border-top:none;">
+    <div class="hero-dots" aria-hidden="true"></div>
+    <div class="eyebrow">Wholesale Counter &middot; Ghorthambha, Giridih, Jharkhand</div>
+    <h1>Grocery and cosmetics, <span class="accent">stocked on one counter.</span></h1>
+    <p class="lede">S S Bhandar supplies local retail shops in and around Ghorthambha, Giridih with grocery staples, cosmetics, and a diversified range of harder-to-find items most wholesalers don't carry — all from a single counter.</p>
+    <div class="tags">
+      <span class="tag">Grocery</span>
+      <span class="tag">Cosmetics</span>
+      <span class="tag">Wholesale</span>
+      <span class="tag">Rare Items</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="stock-heading" class="reveal">
+    <h2 id="stock-heading">What's on the counter</h2>
+    <div class="grid-12">
+      <div class="card cat-card">
+        <span class="num">01</span>
+        <h3>Staple Grocery</h3>
+        <p>Rice, atta, dal, edible oil, sugar, salt, and everyday kitchen essentials.</p>
+      </div>
+      <div class="card cat-card">
+        <span class="num">02</span>
+        <h3>Spices &amp; Packaged Foods</h3>
+        <p>Masalas, packaged snacks, and other fast-moving packaged goods.</p>
+      </div>
+      <div class="card cat-card">
+        <span class="num">03</span>
+        <h3>Cosmetics &amp; Personal Care</h3>
+        <p>Soaps, shampoos, skincare, and everyday beauty basics.</p>
+      </div>
+      <div class="card cat-card">
+        <span class="num">04</span>
+        <h3>Rare &amp; Hard-to-Find Items</h3>
+        <p>The diversified extra range that usually sends retailers to a second or third supplier — stocked here on the same counter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-heading" class="reveal">
+    <h2 id="why-heading">Why retailers use one counter</h2>
+    <div class="why">
+      <p>Most local wholesalers specialise narrowly — one for grocery, another for cosmetics, a third for anything unusual. That means separate trips, separate orders, separate delays.</p>
+      <p>S S Bhandar keeps a deliberately wide, diversified basket under one roof, so a retail shop owner in Ghorthambha can stock up in a single stop instead of running between suppliers.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-heading" class="reveal">
+    <h2 id="faq-heading">Questions retailers ask</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>Where can I source grocery and cosmetic wholesale near Ghorthambha, Giridih?</summary>
+        <p>S S Bhandar is a wholesale counter based in Ghorthambha, Giridih (Jharkhand), supplying grocery and cosmetic items to local retail shops in the surrounding area.</p>
+      </details>
+      <details class="faq">
+        <summary>Does S S Bhandar stock both grocery and cosmetics?</summary>
+        <p>Yes. Grocery staples and cosmetic/personal-care items are carried at the same counter, so retailers don't need two separate suppliers.</p>
+      </details>
+      <details class="faq">
+        <summary>Can I find rare or hard-to-find items here?</summary>
+        <p>Yes — alongside everyday staples, S S Bhandar carries a diversified range of items that most local wholesalers don't typically stock.</p>
+      </details>
+      <details class="faq">
+        <summary>Who does S S Bhandar supply to?</summary>
+        <p>Local retail shopkeepers and small stores in and around Ghorthambha, Giridih.</p>
+      </details>
+      <details class="faq">
+        <summary>Is there an online ordering option?</summary>
+        <p>Not yet — S S Bhandar currently operates as an in-person wholesale counter.</p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="visit-heading" class="reveal">
+    <h2 id="visit-heading">Visit the counter</h2>
+    <div class="grid-12">
+      <div class="visit-row">
+        <span class="k">Address</span>
+        <span class="v"><span class="placeholder">add exact address</span></span>
+      </div>
+      <div class="visit-row">
+        <span class="k">Phone</span>
+        <span class="v"><span class="placeholder">add contact number</span></span>
+      </div>
+      <div class="visit-row">
+        <span class="k">Hours</span>
+        <span class="v"><span class="placeholder">add opening hours</span></span>
+      </div>
+      <div class="visit-row">
+        <span class="k">Serves</span>
+        <span class="v">Ghorthambha, Giridih and nearby localities</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>S S Bhandar &middot; Grocery &amp; Cosmetics Wholesale &middot; Ghorthambha, Giridih</footer>
+
+</div>
+
+<script>
+  (function () {
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || !("IntersectionObserver" in window)) return;
+    var items = document.querySelectorAll(".reveal");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
