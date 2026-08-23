@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://swamivivekanand380-byte.github.io/ss-bhandar/sitemap.xml
